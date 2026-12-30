@@ -45,7 +45,7 @@ This project uses **Prisma ORM** with SQLite. The schema, client setup and idemp
 
 ## AI use
 
-An AI assistant helped inspect and improve the existing project, implement the editable worklist, and check the workflow and prioritization edge cases. The initial recommendations endpoint returned only ten orders, which made it impossible to compare alternatives; I changed it to return the full ranked candidate list and kept the ten-order limit in the selection UI. I ran `npm test` (9 tests) and `npm run build` (TypeScript check and Vite production build). Before submitting, add the exact AI tools/prompts you used and any additional checks you personally performed.
+An AI assistant helped inspect and improve the existing project, implement the editable worklist, and check the workflow and prioritization edge cases. The initial recommendations endpoint returned only ten orders, which made it impossible to compare alternatives; I changed it to return the full ranked candidate list and kept the ten-order limit in the selection UI. I ran `npm test` (10 tests) and `npm run build` (TypeScript check and Vite production build). Before submitting, add the exact AI tools/prompts you used and any additional checks you personally performed.
 
 ## Unfinished / next steps
 
