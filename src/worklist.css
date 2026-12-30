@@ -1,0 +1,56 @@
+.selection-count{margin-left:auto;padding:7px 10px;border:1px solid #dce8e9;border-radius:8px;background:#f4f8f8;color:#17596b;font:800 13px Manrope;white-space:nowrap}
+.selection-count span{font:500 9px 'DM Sans';color:#81929c}
+.pick-summary{display:flex;align-items:center;gap:16px;padding:10px 19px;border-bottom:1px solid #f0f2f5;background:#fcfdfd}
+.pick-summary>span{display:flex;align-items:center;gap:6px;color:#788696;font-size:9px}
+.summary-dot{width:7px;height:7px;border-radius:50%}
+.summary-dot.urgent{background:#d66b5e}.summary-dot.soon{background:#c58a34}.summary-dot.steady{background:#56a07c}
+.pick-summary .candidate-total{margin-left:auto;color:#97a2ad}
+.priority-row.chosen{padding:9px 0;gap:11px}
+.priority-row.chosen .priority-order{width:175px;flex-shrink:0}
+.priority-row.chosen .priority-reason{min-width:115px}
+.pick-remove{flex:0 0 25px;width:25px;height:25px;border:1px solid transparent;border-radius:6px;background:transparent;color:#9aa5b1;display:grid;place-items:center;cursor:pointer}
+.pick-remove:hover{border-color:#f1d7d4;background:#fff4f2;color:#c85e52}
+.alternatives{border-top:1px solid #f0f2f5}
+.alternatives>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 18px;cursor:pointer;color:#536477;font-size:10px;font-weight:600}
+.alternatives>summary::-webkit-details-marker{display:none}
+.alternatives>summary:before{content:'＋';color:#27758a;font-size:13px;margin-right:-6px}
+.alternatives[open]>summary:before{content:'−'}
+.alternatives>summary>span{margin-right:auto}
+.alternatives>summary b{margin-left:5px;padding:2px 6px;border-radius:5px;background:#edf3f5;color:#5f7884;font-size:9px}
+.reset-picks{border:0;background:transparent;color:#34788a;font:600 9px 'DM Sans';cursor:pointer}
+.reset-picks:hover{text-decoration:underline}
+.alternatives-body{padding:0 18px 14px}
+.alternatives-intro{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+.alternatives-intro>div b,.alternatives-intro>div span{display:block}
+.alternatives-intro>div b{font:700 10px Manrope;color:#35475a}
+.alternatives-intro>div span{margin-top:3px;font-size:9px;color:#929daa}
+.candidate-search{display:flex;align-items:center;gap:7px;width:210px;padding:0 9px;border:1px solid #e5e9ef;border-radius:6px;color:#8e9aa8}
+.candidate-search:focus-within{border-color:#4d8999;box-shadow:0 0 0 3px #e8f2f4}
+.candidate-search input{width:100%;padding:7px 0;border:0;outline:0;background:transparent;color:#536174;font:10px 'DM Sans'}
+.alternative-list{max-height:255px;overflow:auto;border:1px solid #edf0f3;border-radius:8px}
+.alternative-row{display:flex;align-items:center;gap:11px;min-height:45px;padding:7px 10px;border-bottom:1px solid #f0f2f5}
+.alternative-row:last-child{border-bottom:0}
+.alternative-rank{width:24px;color:#9aa5b1;font-size:9px;font-weight:700}
+.alternative-row .priority-order{width:175px;flex-shrink:0}
+.alternative-row .priority-reason{min-width:110px}
+.add-pick{min-width:51px;height:25px;margin-left:auto;border:1px solid #dce8e9;border-radius:6px;background:#f6f9f9;color:#276c7c;font:600 9px 'DM Sans';cursor:pointer}
+.add-pick:hover:not(:disabled){background:#eaf4f5;border-color:#c4dcdf}
+.add-pick:disabled{color:#abb4bd;background:#f6f7f8;cursor:not-allowed}
+.alternatives .empty{padding:16px}
+@media(max-width:760px){
+  .brand>div:last-child{display:none}
+  .brand{justify-content:center}
+  .pick-summary{gap:9px;padding:9px 12px;flex-wrap:wrap}
+  .pick-summary .candidate-total{margin-left:0}
+  .priority-row.chosen{gap:6px;flex-wrap:wrap;padding:10px 0}
+  .priority-row.chosen .priority-order{width:calc(100% - 55px)}
+  .priority-row.chosen .priority-reason{width:calc(100% - 50px);margin-left:32px}
+  .priority-row.chosen .priority-due{width:auto;margin-left:auto}
+  .alternatives>summary{padding:11px 12px}
+  .alternatives-body{padding:0 12px 12px}
+  .alternatives-intro{align-items:stretch;flex-direction:column}
+  .candidate-search{width:100%}
+  .alternative-row{gap:7px;flex-wrap:wrap}
+  .alternative-row .priority-order{width:calc(100% - 40px)}
+  .alternative-row .priority-reason{width:calc(100% - 80px)}
+}
